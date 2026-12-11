@@ -35,7 +35,8 @@
         "searchHint": "#FF77736D",
         "rackLabel": "#E6F0A23C"
       },
-      "rack": {}
+      "rack": {},
+      "bytes": 760321
     },
     {
       "id": "steel",
@@ -96,7 +97,8 @@
         "chipBg": "#FFC2C6CC",
         "chipBorder": "#FF9EA4AC",
         "chipText": "#FF34373C"
-      }
+      },
+      "bytes": 697903
     },
     {
       "id": "core",
@@ -160,7 +162,8 @@
         "chipBg": "#FFE0B400",
         "chipBorder": "#FFA87E00",
         "chipText": "#FF3C1268"
-      }
+      },
+      "bytes": 746386
     },
     {
       "id": "sunset",
@@ -225,7 +228,8 @@
         "chipBg": "#FFF09030",
         "chipBorder": "#FFB0401E",
         "chipText": "#FF3A0A48"
-      }
+      },
+      "bytes": 690884
     },
     {
       "id": "manga",
@@ -288,7 +292,8 @@
         "chipBg": "#FFFFE680",
         "chipBorder": "#FFF01E28",
         "chipText": "#FFC0141E"
-      }
+      },
+      "bytes": 754498
     },
     {
       "id": "stainless",
@@ -349,7 +354,8 @@
         "chipBg": "#FF8C9199",
         "chipBorder": "#FF6E747C",
         "chipText": "#FF1E2126"
-      }
+      },
+      "bytes": 657216
     },
     {
       "id": "neon",
@@ -414,7 +420,8 @@
         "chipBg": "#FFFF70C8",
         "chipBorder": "#FFB0006A",
         "chipText": "#FF28002A"
-      }
+      },
+      "bytes": 635885
     },
     {
       "id": "duo",
@@ -478,7 +485,8 @@
         "chipBg": "#FFB490F0",
         "chipBorder": "#FFFF3CAF",
         "chipText": "#FF2A0A58"
-      }
+      },
+      "bytes": 640932
     },
     {
       "id": "violet",
@@ -543,7 +551,8 @@
         "chipBg": "#FF5C26A4",
         "chipBorder": "#FF78A0FF",
         "chipText": "#FFF0E0FF"
-      }
+      },
+      "bytes": 621152
     },
     {
       "id": "lime",
@@ -606,7 +615,8 @@
         "chipBg": "#FF7A9CC0",
         "chipBorder": "#FF10162F",
         "chipText": "#FF10162F"
-      }
+      },
+      "bytes": 682503
     },
     {
       "id": "moon",
@@ -670,7 +680,8 @@
         "chipBg": "#FF1E2638",
         "chipBorder": "#FF50DCFF",
         "chipText": "#FFE8F4FF"
-      }
+      },
+      "bytes": 598879
     },
     {
       "id": "sky",
@@ -735,7 +746,8 @@
         "chipBg": "#FF3A1470",
         "chipBorder": "#FFFF32B4",
         "chipText": "#FFF0DCFF"
-      }
+      },
+      "bytes": 616758
     }
   ]
 }
