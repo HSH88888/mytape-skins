@@ -36,12 +36,12 @@
         "rackLabel": "#E6F0A23C"
       },
       "rack": {},
-      "bytes": 760321
+      "bytes": 784272
     },
     {
       "id": "steel",
       "name": "STEEL WHITE",
-      "sub": "흰 스테인리스",
+      "sub": "은색 브러시드",
       "files": {
         "thumb": "thumb.jpg",
         "deck": "deck.jpg",
@@ -68,37 +68,37 @@
         "titleInk": "#FF2A241D",
         "searchText": "#FF202226",
         "searchHint": "#FF6E7178",
-        "rackLabel": "#FF34373C"
+        "rackLabel": "#FF2C2E32"
       },
       "rack": {
         "panel": [
-          "#FFDCDFE3",
-          "#FFC8CCD2",
-          "#FFD6D9DE"
+          "#FFD4D5D6",
+          "#FFC0C1C2",
+          "#FFA9AAAB"
         ],
-        "edge": "#FF9EA4AC",
-        "grain": "#FF8A9099",
+        "edge": "#FF7E8186",
+        "grain": "#FF8A8E93",
         "grainAlpha": 0.1,
-        "head": "#FF4A4F57",
-        "headLine": "#997A808A",
-        "shelf": "#FF8A9099",
+        "head": "#FF2C2E32",
+        "headLine": "#99767A80",
+        "shelf": "#FF7E8288",
         "shelfLine": "#FFF2F4F6",
         "sheet": [
-          "#FFCDD1D6",
-          "#FFB8BDC4"
+          "#FFCDD0D3",
+          "#FFB4B8BC"
         ],
         "plateLine": "#FF8E949C",
         "plateLine2": "#FFF2F4F6",
         "plateTop": "#FFF2F4F6",
         "screw": "#FFB4B9C0",
         "screwRim": "#FF6E747C",
-        "screwCross": "#FF6E747C",
-        "plateShade": "#0A000000",
-        "chipBg": "#FFC2C6CC",
-        "chipBorder": "#FF9EA4AC",
-        "chipText": "#FF34373C"
+        "screwCross": "#FF5E646C",
+        "plateShade": "#14000000",
+        "chipBg": "#FFDDDEE0",
+        "chipBorder": "#FF8E9298",
+        "chipText": "#FF2C2E32"
       },
-      "bytes": 697903
+      "bytes": 771452
     },
     {
       "id": "core",
@@ -163,7 +163,7 @@
         "chipBorder": "#FFA87E00",
         "chipText": "#FF3C1268"
       },
-      "bytes": 746386
+      "bytes": 763128
     },
     {
       "id": "sunset",
@@ -229,7 +229,7 @@
         "chipBorder": "#FFB0401E",
         "chipText": "#FF3A0A48"
       },
-      "bytes": 690884
+      "bytes": 708203
     },
     {
       "id": "manga",
@@ -293,7 +293,7 @@
         "chipBorder": "#FFF01E28",
         "chipText": "#FFC0141E"
       },
-      "bytes": 754498
+      "bytes": 772317
     },
     {
       "id": "stainless",
@@ -355,7 +355,7 @@
         "chipBorder": "#FF6E747C",
         "chipText": "#FF1E2126"
       },
-      "bytes": 657216
+      "bytes": 672099
     },
     {
       "id": "neon",
@@ -421,7 +421,7 @@
         "chipBorder": "#FFB0006A",
         "chipText": "#FF28002A"
       },
-      "bytes": 635885
+      "bytes": 650085
     },
     {
       "id": "duo",
@@ -486,7 +486,7 @@
         "chipBorder": "#FFFF3CAF",
         "chipText": "#FF2A0A58"
       },
-      "bytes": 640932
+      "bytes": 657072
     },
     {
       "id": "violet",
@@ -552,7 +552,7 @@
         "chipBorder": "#FF78A0FF",
         "chipText": "#FFF0E0FF"
       },
-      "bytes": 621152
+      "bytes": 638155
     },
     {
       "id": "lime",
@@ -616,7 +616,7 @@
         "chipBorder": "#FF10162F",
         "chipText": "#FF10162F"
       },
-      "bytes": 682503
+      "bytes": 696754
     },
     {
       "id": "moon",
@@ -681,7 +681,7 @@
         "chipBorder": "#FF50DCFF",
         "chipText": "#FFE8F4FF"
       },
-      "bytes": 598879
+      "bytes": 614415
     },
     {
       "id": "sky",
@@ -747,7 +747,7 @@
         "chipBorder": "#FFFF32B4",
         "chipText": "#FFF0DCFF"
       },
-      "bytes": 616758
+      "bytes": 634630
     }
   ]
 }
