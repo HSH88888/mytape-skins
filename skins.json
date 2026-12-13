@@ -77,8 +77,10 @@
           "#FFA9AAAB"
         ],
         "edge": "#FF7E8186",
+        "edgeWidth": 1.5,
         "grain": "#FF8A8E93",
         "grainAlpha": 0.1,
+        "grainLines": 14,
         "head": "#FF2C2E32",
         "headLine": "#99767A80",
         "shelf": "#FF7E8288",
